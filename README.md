@@ -30,6 +30,7 @@ In the finance world, MCP acts as the **standardized connector** between the LLM
 - [**mcp-crm-automation**](https://xbstack.com/ai/best-ai-agents-crm-automation/) - *[Benchmark]* Comparing AI agents for HubSpot and Salesforce orchestration in 2026.
 - [**mcp-legal-audit**](https://xbstack.com/ai/how-to-build-ai-contract-review-agent/) - *[Tutorial]* Automated risk detection and clause extraction for investment agreements.
 - [**mcp-quant-connect**](https://github.com/example/mcp-quant) - Connect your AI agent to QuantConnect for backtesting.
+- [**Stax Labs**](https://github.com/Stax-app/stax-skill) - Screen stocks on a chosen date and run rule-based equity backtests from an MCP client with a Stax API key.
 - [**mcp-doc-audit**](https://xbstack.com/ai/comparison-of-ai-document-analysis-agents/) - *[Benchmark]* Comparing AI agents for complex PDF/Annual Report parsing in 2026.
 - [**mcp-log-audit**](https://xbstack.com/ai/ai-log-analysis-agent/) - *[Tutorial]* AI agents for DevOps observability and financial infrastructure monitoring.
 - [**mcp-excel-bridge**](https://github.com/example/mcp-excel) - Let AI read and write complex financial models directly in `.xlsx`.
