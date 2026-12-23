@@ -36,6 +36,7 @@ In the finance world, MCP acts as the **standardized connector** between the LLM
 
 ### 📰 News & Sentiment
 - [**mcp-news-triage**](https://xbstack.com/ai/ai-github-issue-triage-agent/) - *[Case Study]* Using AI agents to filter and categorize market-moving news via Webhooks.
+- [**Mooncatcher Wire**](https://www.mooncatcherwire.com/agents/) - Free MCP server for live crypto news ranked by market impact, with search, topic pages, and a daily AI digest; no API key required. [Source](https://github.com/TEA-Core/mooncatcherwire-mcp)
 - [**mcp-meeting-audit**](https://xbstack.com/ai/how-to-build-ai-meeting-summarization-agent/) - *[Tutorial]* Transforming meeting audio into auditable financial records and TODOs.
 
 ---
